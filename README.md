@@ -14,6 +14,13 @@ All topics are **not reviewed here**; this is not a live solved/broken status
 tracker. The same dataset is validated offline with `python -m axiomforge.frontier`.
 See [mission and evidence boundaries](docs/MATHEMATICAL_FRONTIER.md).
 
+## Mathematical Frontier R0.2 — Provenance
+
+Publisher-page observations, source dates, limitations, and offline local
+artifact SHA-256 receipts are now supported. No source bytes are captured by
+the initial registry. See [provenance contract](docs/FRONTIER_PROVENANCE.md).
+Run `python -m axiomforge.provenance validate` for the offline schema check.
+
 ## Discipline contract
 
 - Machine proof is unreachable with the bundled stub prover.

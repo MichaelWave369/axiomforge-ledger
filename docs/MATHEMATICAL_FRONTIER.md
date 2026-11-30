@@ -28,8 +28,7 @@ are included.
 ## Nine-phase mission
 
 1. Cartography: canonical registry and read-only view (this candidate).
-2. Provenance: independently reviewed primary sources, versioned artifacts,
-   content hashes, chronology, claim-level citations.
+2. Provenance: [R0.2 documentary source registry and offline fingerprints](FRONTIER_PROVENANCE.md). Full paper review and actual capture remain pending.
 3. Verification: validated PhiProof receipts; PASS applies only to an individual check.
 4. Formalism: bounded, isolated Lean checker with frozen canonical statements,
    pinned dependencies, explicit axioms and reproducible logs; no untrusted
