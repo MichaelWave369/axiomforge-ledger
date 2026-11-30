@@ -1,0 +1,12 @@
+.frontierfilters{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.frontierfilters label{min-width:0;display:block;color:#bcebd5}
+.frontierfilters .field{width:100%;margin-top:9px}
+.frontiergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.frontieritem h3{margin:0 0 12px;color:#eaf2ee}
+.frontieritem p{line-height:1.55}
+.frontieritem summary{cursor:pointer;color:#bcebd5;padding:9px 0}
+.frontieritem a{color:#bcebd5;text-decoration:underline;overflow-wrap:anywhere}
+.frontieritem ul{padding-left:20px}
+.nav{flex-wrap:wrap}
+@media(max-width:1050px){.frontiergrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.frontiergrid,.frontierfilters{grid-template-columns:1fr}}

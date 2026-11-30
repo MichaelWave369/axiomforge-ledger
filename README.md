@@ -6,6 +6,14 @@ AxiomForge converts natural-language claims into structured receipts with assump
 
 **React GitHub Pages:** https://michaelwave369.github.io/axiomforge-ledger/ (available after enabling Pages via Actions and merging the frontend PR).
 
+## Mathematical Frontier R0.1
+
+The new Frontier tab maps 26 mathematical and cryptographic topics with stable
+identifiers, scope boundaries, category/search controls, and reference leads.
+All topics are **not reviewed here**; this is not a live solved/broken status
+tracker. The same dataset is validated offline with `python -m axiomforge.frontier`.
+See [mission and evidence boundaries](docs/MATHEMATICAL_FRONTIER.md).
+
 ## Discipline contract
 
 - Machine proof is unreachable with the bundled stub prover.
