@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import Frontier from './Frontier.jsx';
 
 const REPO = 'https://github.com/MichaelWave369/axiomforge-ledger';
 const EXAMPLES = [
@@ -97,7 +98,7 @@ function App() {
     </header>
     <div className="notice"><strong>STATIC RESEARCH EXPLORER</strong><span>Browser preview only. This site does not run the Python engine, database, simulations, or proof backend.</span></div>
     <nav className="nav" aria-label="Research sections">
-      {[['workbench','01 / Workbench'],['ledger','02 / Receipt Ledger'],['method','03 / Method']].map(([id,name])=>
+      {[['workbench','01 / Workbench'],['ledger','02 / Receipt Ledger'],['method','03 / Method'],['frontier','04 / Frontier']].map(([id,name])=>
         <button key={id} onClick={()=>setTab(id)} className={tab===id?'active':''} aria-current={tab===id?'page':undefined}>{name}</button>
       )}
       <a href={REPO} target="_blank" rel="noreferrer">SOURCE ↗</a>
@@ -160,6 +161,7 @@ function App() {
         </section>
       </div>:<div className="empty"><span>◇</span><h3>No receipts imported.</h3><p>Example claims are not fabricated receipts. Run the backend, export real receipts, and inspect them here.</p><a href={REPO+'#run-the-python-workbench'} target="_blank" rel="noreferrer">HOW TO RUN THE BACKEND ↗</a></div>}
     </main>}
+    {tab==='frontier'&&<Frontier/>}
     {tab==='method'&&<main className="content">
       <div className="sectionline"><span>03 / EVIDENCE PIPELINE</span><span>GOVERNED BY DISCLOSED LIMITS</span></div>
       <section className="methodhero"><p className="eyebrow">THE DISCIPLINE CONTRACT</p><h2>Evidence before elevation.</h2><p>AxiomForge evaluates claims without confusing plausibility, a passing test, and machine-verified proof. Every conclusion must stay attached to its assumptions.</p></section>
